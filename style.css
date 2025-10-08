@@ -1,10 +1,7 @@
 :root {
-    --main-color: #E2001A;
-    --bg-color: #fff;
     --header-bg-color: #f7f7f7;
     --navbar-bg-color: #fff;
     --button-hover-bg-color: var(--header-bg-color);
-    --arrow-color: var(--main-color);
     /*--text-on-primary-background: #fff!important;*/
     --ai-gradient-custom: linear-gradient(white, white) padding-box,
         linear-gradient(to bottom right, #2567f4 0%, #8e51e7 50%, #eb3f40 100%) border-box;
@@ -27,14 +24,10 @@
     background: var(--header-bg-color) !important;
 }
 
-.workspace.dynamic-width {
-    background: var(--bg-color);
-}
-
 /* ===================== Active States ===================== */
 .chip.active,
 .toggle-button.active {
-    background-color: var(--main-color) !important;
+    background-color: var(--primary-500) !important;
 }
 
 /* ===================== Skills Gauge ===================== */
