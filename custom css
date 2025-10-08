@@ -1,0 +1,195 @@
+:root {
+    --main-color: #E2001A;
+    --bg-color: #fff;
+    --header-bg-color: #f7f7f7;
+    --navbar-bg-color: #fff;
+    --button-hover-bg-color: var(--header-bg-color);
+    --arrow-color: var(--main-color);
+    /*--text-on-primary-background: #fff!important;*/
+    --ai-gradient-custom: linear-gradient(white, white) padding-box,
+        linear-gradient(to bottom right, #2567f4 0%, #8e51e7 50%, #eb3f40 100%) border-box;
+    --ai-gradient-custom-text: linear-gradient(
+        90deg,
+        #2567F4 0%,
+        #8E51E7 25%,
+        #EB4040 50%,
+        #8E51E7 75%,
+        #2567F4 100%
+    );
+}
+
+/* ===================== Layout Colors ===================== */
+.navigation-bar-container {
+    background-color: var(--navbar-bg-color);
+}
+
+.header-container {
+    background: var(--header-bg-color) !important;
+}
+
+.workspace.dynamic-width {
+    background: var(--bg-color);
+}
+
+/* ===================== Active States ===================== */
+.chip.active,
+.toggle-button.active {
+    background-color: var(--main-color) !important;
+}
+
+/* ===================== Skills Gauge ===================== */
+.target-achievement-container .gauge {
+    background-color: var(--neutral-50) !important;
+}
+
+/* ===================== Misc Cleanup ===================== */
+#pendo-base,
+.card-holder {
+    display: none !important;
+}
+
+.profile-banner {
+    margin-bottom: -50px;
+}
+
+.widget-image.profile-banner-image {
+    height: 120px !important;
+}
+
+/* --- Popup (toast) removal --- 
+.notification-toast {
+    display: none !important;
+}*/
+
+/* ===================== Welcome / Shortcuts ===================== */
+#welcome {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.shortcut-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 12px 0 25px;
+}
+
+.shortcut-action {
+    background-color: var(--primary-500);
+    width: auto;
+    height: 56px;
+    padding: 16px;
+    border-radius: 8px;
+    color: var(--text-on-primary-background);
+}
+
+.shortcut-action-2 {
+    background: var(--primary-100);
+    color: var(--primary-500);
+    width: auto;
+    height: 56px;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.shortcut-action:hover {
+    cursor: pointer;
+    background: var(--primary-600);
+}
+
+.shortcut-action-2:hover {
+    cursor: pointer;
+    background: var(--primary-200);
+}
+
+.shortcut-action-text {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.action-link {
+    text-decoration: none;
+}
+
+/* ===================== Language Toggle ===================== */
+[lang="fr"] #html_fr,
+[lang="en"] #html_en {
+    display: block;
+}
+
+[lang="fr"] #html_en,
+[lang="en"] #html_fr {
+    display: none;
+}
+
+/* ===================== AI Showcase / Gradient ===================== */
+
+/* --- Border Gradient Animation --- */
+.card-container[data-test="blank-course-creation-card"] .front,
+.card-container[data-test="ai-generated-course-creation-card"] .front,
+.course-creation-inline-mini,
+.create-dropdown,
+.border-animation-box.ai-assistant-box,
+.ai-correction-container {
+    background: var(--ai-gradient-custom);
+    border-radius: 8px;
+    border: 3px solid transparent !important;
+    box-shadow: 0 0 20px -8px #8e51e7;
+    background-size: 200% 200%;
+    animation: gradientAnimation 2s linear infinite;
+}
+
+.create-dropdown {
+    border-radius: 12px;
+}
+
+/* --- Text Gradient Animation --- */
+a[href="/group/58be7abeccfea012a0ca55c3/settings/aiAssistance"] .fitted-text,
+div[data-test="group-settings-aiAssistance"] > a > .fitted-text,
+div[data-test="course-creation-popup-title"],
+div#recommendedELampTrainings .page-section-title,
+button[data-test="create-item-course"] .action-label {
+    background: var(--ai-gradient-custom-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 100%;
+    background-repeat: repeat-x;
+    animation: gradient-slide 3s linear infinite;
+}
+
+/* --- Icon Color Override --- */
+a[href="/group/58be7abeccfea012a0ca55c3/settings/aiAssistance"] svg,
+div[data-test="group-settings-aiAssistance"] > a > div > svg,
+button[data-test="create-item-course"] svg {
+    color: #2567F4 !important;
+}
+
+/* --- Section Icon Prefix --- */
+div#recommendedELampTrainings .page-section-title::before {
+    content: "✨ ";
+}
+
+/* ===================== Animations ===================== */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 100% 100%;
+    }
+    50% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+@keyframes gradient-slide {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 200% 0%;
+    }
+}
